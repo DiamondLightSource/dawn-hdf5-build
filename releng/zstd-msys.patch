@@ -1,8 +1,8 @@
 # From https://github.com/facebook/zstd/pull/1916
 #
-diff -ur zstd-1.5.7/lib/Makefile zstd-1.5.7-new/lib/Makefile
---- zstd-1.5.7/lib/Makefile	2025-02-19 00:04:24.000000000 +0000
-+++ zstd-1.5.7-new/lib/Makefile	2026-03-11 13:23:45.442071338 +0000
+diff -ur zstd-1.6.0/lib/Makefile zstd-1.6.0-new/lib/Makefile
+--- zstd-1.6.0/lib/Makefile	2026-11-23 22:40:52.000000000 +0000
++++ zstd-1.6.0-new/lib/Makefile	2026-12-15 14:23:11.465749759 +0000
 @@ -286,6 +286,7 @@
  LIBDIR      ?= $(libdir)
  includedir  ?= $(PREFIX)/include
@@ -19,8 +19,8 @@ diff -ur zstd-1.5.7/lib/Makefile zstd-1.5.7-new/lib/Makefile
 +	@$(INSTALL) -d -m 755 $(DESTDIR)$(DLLDIR)/
 +	@$(INSTALL_PROGRAM) $(LIBZSTD) $(DESTDIR)$(DLLDIR)
 +else
- 	ln -sf $(LIBZSTD) $(DESTDIR)$(LIBDIR)/libzstd.$(SHARED_EXT_MAJOR)
- 	ln -sf $(LIBZSTD) $(DESTDIR)$(LIBDIR)/libzstd.$(SHARED_EXT)
+	$(LN) -sf $(LIBZSTD) $(DESTDIR)$(LIBDIR)/libzstd.$(SHARED_EXT_MAJOR)
+	$(LN) -sf $(LIBZSTD) $(DESTDIR)$(LIBDIR)/libzstd.$(SHARED_EXT)
 +endif
  
  .PHONY: install-includes

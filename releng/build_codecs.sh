@@ -14,20 +14,20 @@ ZLIB_VER=2.3.3
 ZLIB_CHK=f9c65aa9c852eb8255b636fd9f07ce1c406f061ec19a2e7d508b318ca0c907d1
 
 LZ4_URL="https://github.com/lz4/lz4/releases/download"
-LZ4_VER=1.10.0
-LZ4_CHK=537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b
+LZ4_VER=1.11.1
+LZ4_CHK=683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7
 
 LZF_URL="http://dist.schmorp.de/liblzf"
 LZF_SRC=liblzf-3.6
 LZF_CHK=9c5de01f7b9ccae40c3f619d26a7abec9986c06c36d260c179cedd04b89fb46a
 
 ZSTD_URL="https://github.com/facebook/zstd/releases/download"
-ZSTD_VER=1.5.7
-ZSTD_CHK=eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3
+ZSTD_VER=1.6.0
+ZSTD_CHK=2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8
 
 CB_URL="https://github.com/Blosc/c-blosc/archive/refs/tags"
-CB_VER=1.21.6
-CB_CHK=9fcd60301aae28f97f1301b735f966cc19e7c49b6b4321b839b4579a0c156f38
+CB_VER=1.21.7
+CB_CHK=3c81252accfeeabd236fa219a8bf564c4feed9feb7a3291c227b03a00adb976f
 
 ZLIB_64=--64
 
